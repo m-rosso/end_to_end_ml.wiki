@@ -86,7 +86,9 @@ The **best complete data pipeline** found during experimentation is illustrated 
 
 <p align = "center">
 Complete data pipeline
-<img src="imgs/pipeline.png" title="Complete data pipeline">
+
+![Complete data pipeline](https://user-images.githubusercontent.com/59896736/190876066-e522f63b-ca93-4d2b-99b1-e5d462b3f3b7.png)
+
 </p>
 
 Note that, even though multiple pipelines were tested, a very simple one was finally chosen, considering that no scaling of numerical variables, no outliers treatment and no features selection were implemented. Besides, the ensemble of predictive models is composed of only a single LightGBM classifier.
@@ -102,7 +104,9 @@ Below we find some evidences on the performance of the predictive model construc
 
 <p align = "center">
 Predicted scores and true labels
-<img src="imgs/fig1.jpg" title="Predicted scores and true labels">
+
+![Predicted scores and true labels](https://user-images.githubusercontent.com/59896736/190876058-cea3d37a-a2e7-49ba-ab5e-f9459e04a960.jpg)
+
 </p>
 
 ### Deployment
@@ -111,8 +115,10 @@ It is crucial to approach deployment in a project like this since it introduces 
 Deployment involves at least three main activities: *application and API development, code and data packaging, and model serving*. Other activities of machine learning production that are important but were not undertaken here are model monitoring, model re-training and issues regarding model governance and auditing. Nonetheless, the deployment architecture developed in this project resembles most of what can be found in real-world projects, and can be summarized by the figure below:
 
 <p align = "center">
-Deployment architecture
-<img src="imgs/deployment.png" title="Deployment architecture">
+
+
+![Deployment architecture](https://user-images.githubusercontent.com/59896736/190876049-58f0b06d-c4d0-46e9-9f49-c2fe5f884478.png)
+
 </p>
 
 Now, tasks of each of the three deployment activities developed in this project are going to be presented and discussed, using codes, commands and comments explaining them.
@@ -310,40 +316,55 @@ Once codes and data have been packaged using Docker, it is possible to have any 
 
 <p align = "center">
 AWS Management Console
-<img src="imgs/fig2.jpg" title="AWS Management Console">
+
+![AWS Management Console](https://user-images.githubusercontent.com/59896736/190876027-3bf16f8c-eff1-4e8e-84ae-67a9c38716e1.jpg)
+
 </p>
 
 <p align = "center">
 EC2 image
-<img src="imgs/fig3.jpg" title="EC2 image">
+
+![EC2 image](https://user-images.githubusercontent.com/59896736/190876019-71e96f8b-a8ac-41df-9b89-1ba3946ca318.jpg)
+
 </p>
 
 <p align = "center">
 Instance type and key pair
-<img src="imgs/fig4.jpg" title="Instance type and key pair">
+
+![Instance type and key pair](https://user-images.githubusercontent.com/59896736/190876008-15a9c5d5-976a-48d7-aef4-94e58fd3aefc.jpg)
+
 </p>
 
 <p align = "center">
 Network settings
-<img src="imgs/fig5.jpg" title="Security group">
+
+![Network settings](https://user-images.githubusercontent.com/59896736/190876003-4322ddab-9add-4442-bdbc-8b78a24443e8.jpg)
+
 </p>
 The security group should allow HTTP (or HTTPS) inbound traffic to the EC2 instance, at the same time it blocks access to other ports, such as port 22, which allows SSH access and control of the instance.
 
 <p align = "center">
 EC2 instance running
-<img src="imgs/fig8.jpg" title="EC2 instance running">
+
+![EC2 instance running](https://user-images.githubusercontent.com/59896736/190875955-6f4ba2f8-adbe-4b17-9622-65a9ad5cde64.jpg)
+
 </p>
 
 To **access the server** and complete its configuration, both Putty or SSH can be used. Figure below illustrates how Putty works. Note how the public IP of the EC2 instance was provided in the host name:
 
 <p align = "center">
+![fig8](https://user-images.githubusercontent.com/59896736/190875923-db8cb839-4290-49b7-8333-a99a905e37ca.jpg)
+
 Putty
-<img src="imgs/fig9.jpg" title="Putty">
+
+![Putty](https://user-images.githubusercontent.com/59896736/190875916-f216e2d1-e868-423d-938a-e0ef7ce09db0.jpg)
+
 </p>
 
 <p align = "center">
-Access to the EC2 instance
-<img src="imgs/fig10.jpg" title="Access to the EC2 instance">
+
+![Access to the EC2 instance](https://user-images.githubusercontent.com/59896736/190875908-772fa507-447e-4e0a-8f01-a9655323c702.jpg)
+
 </p>
 
 Once having access to the EC2 instance, it is possible to complete its **configuration**. Note that this can be automated by inserting the following commands into the *EC2 user data* that will execute them while launching the instance. The first command updates packages that come with the instance.
@@ -377,7 +398,9 @@ The last line runs a demo Docker container and the figure below illustrates the 
 
 <p align = "center">
 Testing Docker
-<img src="imgs/fig11.jpg" title="Testing Docker">
+
+![Testing Docker](https://user-images.githubusercontent.com/59896736/190875897-57c7085c-2e6a-47a8-a2da-d50ee35620de.jpg)
+
 </p>
 
 To configure **IP routing** using Nginx, the following commands should be executed within the EC2 instance.
@@ -391,7 +414,9 @@ To configure **IP routing** using Nginx, the following commands should be execut
 
 <p align = "center">
 Configuring IP routing
-<img src="imgs/fig12.jpg" title="Configuring IP routing">
+
+![Configuring IP routing](https://user-images.githubusercontent.com/59896736/190875879-6a57ac2e-8026-4062-8ebc-0f5388467137.jpg)
+
 </p>
 
 Note how the public IP was provided after "*server_name*", while the port in which the app is running was declared after "*proxy_pass*". Finally, the next command guarantees that everything runs perfectly.
@@ -415,7 +440,9 @@ Now it is time to get the **Docker image** previously created that was pushed in
 
 <p align = "center">
 Docker images
-<img src="imgs/fig13.jpg" title="Docker images">
+
+![Docker images](https://user-images.githubusercontent.com/59896736/190875872-04153b91-41dd-45af-8d54-14897620f269.jpg)
+
 </p>
 
 The synthax of *docker pull* is the following:
@@ -432,26 +459,34 @@ The synthax for running containers is *docker run -d --name <container_name> -p 
 
 <p align = "center">
 Docker containers
-<img src="imgs/fig14.jpg" title="Docker containers">
+
+![Docker containers](https://user-images.githubusercontent.com/59896736/190875859-2dea2001-3745-4cb1-97b5-484811a7ad75.jpg)
+
 </p>
 
 The access to the API can be tested by using a URL as the following. It returns a UI developed by FastAPI so the functioning of the app and API can be tested:
 
 <p align = "center">
 Testing the API
-<img src="imgs/fig15.jpg" title="Testing the API">
+
+![Testing the API](https://user-images.githubusercontent.com/59896736/190875837-c9a510b7-9cd8-4da3-b9bf-056fe3eeb615.jpg)
+
 </p>
 
 However, a better test uses **Postman** to send API calls, reproducing how the application would work in production.
 
 <p align = "center">
 Sending API calls through Postman
-<img src="imgs/fig16.jpg" title="Sending API calls through Postman">
+
+![Sending API calls through Postman](https://user-images.githubusercontent.com/59896736/190875844-8c134fc5-06fd-4690-95e5-ae45c85302d8.jpg)
+
 </p>
 
 <p align = "center">
 Input and prediction saved in a S3 bucket
-<img src="imgs/fig17.jpg" title="Input and prediction saved in a S3 bucket">
+
+![Input and prediction saved in a S3 bucket](https://user-images.githubusercontent.com/59896736/190875816-83429360-003f-4f97-a77c-afa74959e2fe.jpg)
+
 </p>
 
 Finally, an even better way of testing an API is through [*requests*](https://requests.readthedocs.io/en/latest/) Python library, which allows sending **API calls in a programmatic way**. The code snippet below gets 10 samples from available data and uses them to send API requests and to receive and print API responses.
@@ -491,10 +526,10 @@ Figure bellow illustrates that the API tests worked, since different JSON object
 
 <p align = "center">
 Inputs and predictions saved in a S3 bucket
+
+![Inputs and predictions saved in a S3 bucket](https://user-images.githubusercontent.com/59896736/190875703-7cf34466-c321-493a-a016-8fdcad395136.jpg)
+
 </p>
-![Inputs and prediction saved in a S3 bucket](https://user-images.githubusercontent.com/59896736/190873957-bc55b559-1b80-454a-bf44-d1ccf1f32bb4.jpg)
-![fig18](https://user-images.githubusercontent.com/59896736/190875683-282f8774-90f1-440e-ad4e-dd9751819d37.jpg)
-![fig18](https://user-images.githubusercontent.com/59896736/190875703-7cf34466-c321-493a-a016-8fdcad395136.jpg)
 
 ### Backlog
 Even though the project tried to embrace all aspects of an end-to-end machine learning project, a huge number of things are left for future inquirements. Some of the main activities that can improve the quality of the analytical solution developed are:
