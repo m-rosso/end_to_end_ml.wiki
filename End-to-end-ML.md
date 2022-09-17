@@ -493,7 +493,7 @@ Figure bellow illustrates that the API tests worked, since different JSON object
 Inputs and predictions saved in a S3 bucket
 ![](https://github.com/m-rosso/end_to_end_ml/blob/main/docs/imgs/fig18.jpg)
 </p>
-![](https://github.com/m-rosso/end_to_end_ml/blob/main/docs/imgs/fig18.jpg)
+![](https://raw.githubusercontent.com/m-rosso/end_to_end_ml/main/docs/imgs/fig18.jpg)
 ### Backlog
 Even though the project tried to embrace all aspects of an end-to-end machine learning project, a huge number of things are left for future inquirements. Some of the main activities that can improve the quality of the analytical solution developed are:
 * NLP for feature engineering based upon the "description" variable, which brings a text describing each app in the dataset.
