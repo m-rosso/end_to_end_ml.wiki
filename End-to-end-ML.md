@@ -504,5 +504,6 @@ Even though the project tried to embrace all aspects of an end-to-end machine le
 * Creation of user interface for the developed app.
 * Deployment with other AWS services, specially those that are serverless.
 * Development of model monitoring tools.
+![fig18](https://user-images.githubusercontent.com/59896736/190873957-bc55b559-1b80-454a-bf44-d1ccf1f32bb4.jpg)
 
 So this concludes the main documentation of this project. More can be found in *docs* folder or directly in codes present in *notebooks* and *src* folders.
