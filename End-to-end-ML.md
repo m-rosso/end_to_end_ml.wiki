@@ -491,9 +491,8 @@ Figure bellow illustrates that the API tests worked, since different JSON object
 
 <p align = "center">
 Inputs and predictions saved in a S3 bucket
-<img src="imgs/fig18.jpg" title="Inputs and prediction saved in a S3 bucket">
+![Inputs and prediction saved in a S3 bucket](https://user-images.githubusercontent.com/59896736/190873957-bc55b559-1b80-454a-bf44-d1ccf1f32bb4.jpg)
 </p>
-![Book logo](./end_to_end_ml/docs/imgs/fig18.jpg)
 
 ### Backlog
 Even though the project tried to embrace all aspects of an end-to-end machine learning project, a huge number of things are left for future inquirements. Some of the main activities that can improve the quality of the analytical solution developed are:
@@ -504,6 +503,5 @@ Even though the project tried to embrace all aspects of an end-to-end machine le
 * Creation of user interface for the developed app.
 * Deployment with other AWS services, specially those that are serverless.
 * Development of model monitoring tools.
-![fig18](https://user-images.githubusercontent.com/59896736/190873957-bc55b559-1b80-454a-bf44-d1ccf1f32bb4.jpg)
 
 So this concludes the main documentation of this project. More can be found in *docs* folder or directly in codes present in *notebooks* and *src* folders.
