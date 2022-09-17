@@ -491,7 +491,7 @@ Figure bellow illustrates that the API tests worked, since different JSON object
 
 <p align = "center">
 Inputs and predictions saved in a S3 bucket
-<img src="[./imgs/fig18.jpg](https://github.com/m-rosso/end_to_end_ml/blob/main/docs/imgs/fig18.jpg)" title="Inputs and prediction saved in a S3 bucket">
+![](https://github.com/m-rosso/end_to_end_ml/blob/main/docs/imgs/fig18.jpg)
 </p>
 
 ### Backlog
