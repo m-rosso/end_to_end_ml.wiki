@@ -493,7 +493,7 @@ Figure bellow illustrates that the API tests worked, since different JSON object
 Inputs and predictions saved in a S3 bucket
 <img src="imgs/fig18.jpg" title="Inputs and prediction saved in a S3 bucket">
 </p>
-![Book logo](/end_to_end_ml/docs/imgs/fig18.jpg)
+![Book logo](./end_to_end_ml/docs/imgs/fig18.jpg)
 
 ### Backlog
 Even though the project tried to embrace all aspects of an end-to-end machine learning project, a huge number of things are left for future inquirements. Some of the main activities that can improve the quality of the analytical solution developed are:
