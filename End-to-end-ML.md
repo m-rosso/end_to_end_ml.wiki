@@ -5,7 +5,7 @@ This project has the purpose of integrating different aspects of a machine learn
 * Apply several distinct technologies.
 * Improve project management skills.
 * Implement a deployment solution as realistic as possible.
-* More concretely, *develop a complete data product (model + API) that could constitute a mobile app whose goal will be discussed next*.
+* More concretely, this project wants to *develop a complete data product (model + API) that could constitute a mobile app whose goal will be discussed next*.
 
 Having these objectives in mind, the following **assumptions** were raised:
 * Does not optimize model performance as it would in a business scenario.
@@ -491,9 +491,9 @@ Figure bellow illustrates that the API tests worked, since different JSON object
 
 <p align = "center">
 Inputs and predictions saved in a S3 bucket
-![](https://github.com/m-rosso/end_to_end_ml/blob/main/docs/imgs/fig18.jpg)
+<img src="imgs/fig18.jpg" title="Inputs and prediction saved in a S3 bucket">
 </p>
-![](https://raw.githubusercontent.com/m-rosso/end_to_end_ml/main/docs/imgs/fig18.jpg)
+
 ### Backlog
 Even though the project tried to embrace all aspects of an end-to-end machine learning project, a huge number of things are left for future inquirements. Some of the main activities that can improve the quality of the analytical solution developed are:
 * NLP for feature engineering based upon the "description" variable, which brings a text describing each app in the dataset.
