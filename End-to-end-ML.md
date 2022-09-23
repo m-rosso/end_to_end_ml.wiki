@@ -16,14 +16,12 @@ Having these objectives in mind, the following **assumptions** were raised:
 The dataset used to develop this project was found in [Kaggle](https://www.kaggle.com/datasets/saurabhshahane/android-permission-dataset) and it has 184 columns that are attributes for the 27310 rows, each consisting of a single mobile app. The **target variable** is binary and takes value 1 if the app is a malware and 0 otherwise. All remaining columns are potential features, some of which give summary descriptions of the app (price, category, rating), while others indicate actions performed by the app or interactions between the app and the operating system.
 
 Given the binary target variable, the data science problem demanding the development of an analytical solution consists of a supervised learning task of **binary classification**. In order to motivate the construction of a complete solution from *end-to-end*, involving not only a trained machine learning model, but also a deployment as realistic as possible, we can imagine the following situation from the dataset available:
-<div>
-<i>
-<center>
-We want to develop a mobile application that, once installed on a device, should provide information regarding the safety of whatever mobile app that would be installed thereafter.
-</center>
-</i>
-</div>
-<br>
+
+<p align='center'>
+
+*We want to develop a mobile application that, once installed on a device, should provide information regarding the safety of whatever mobile app that would be installed thereafter.*
+
+</p>
 
 Therefore, the project wants to create a *machine learning product* which is an **app**, composed of a **model** that calculates the risk of a mobile app being a malware, and an **API** that could be integrated with an app store and with the user by sending him/her a warning message when the mobile app that is about to be downloaded is too risky.
 
@@ -87,7 +85,11 @@ The **best complete data pipeline** found during experimentation is illustrated 
 <p align = "center">
 Complete data pipeline
 
-![Complete data pipeline](https://user-images.githubusercontent.com/59896736/190876066-e522f63b-ca93-4d2b-99b1-e5d462b3f3b7.png)
+</p>
+
+<p align = "center">
+
+![Complete data pipeline](https://user-images.githubusercontent.com/59896736/191876557-04b23e42-cfad-4285-90f1-a272689d6848.png)
 
 </p>
 
@@ -105,6 +107,10 @@ Below we find some evidences on the performance of the predictive model construc
 <p align = "center">
 Predicted scores and true labels
 
+</p>
+
+<p align = "center">
+
 ![Predicted scores and true labels](https://user-images.githubusercontent.com/59896736/190876058-cea3d37a-a2e7-49ba-ab5e-f9459e04a960.jpg)
 
 </p>
@@ -115,9 +121,13 @@ It is crucial to approach deployment in a project like this since it introduces 
 Deployment involves at least three main activities: *application and API development, code and data packaging, and model serving*. Other activities of machine learning production that are important but were not undertaken here are model monitoring, model re-training and issues regarding model governance and auditing. Nonetheless, the deployment architecture developed in this project resembles most of what can be found in real-world projects, and can be summarized by the figure below:
 
 <p align = "center">
+Deployment architecture
 
+</p>
 
-![Deployment architecture](https://user-images.githubusercontent.com/59896736/190876049-58f0b06d-c4d0-46e9-9f49-c2fe5f884478.png)
+<p align = "center">
+
+![Deployment architecture](https://user-images.githubusercontent.com/59896736/191876496-e4f7eff1-123a-41ff-a763-7548e15a0087.png)
 
 </p>
 
